@@ -1,5 +1,3 @@
-# Zebra Programming Language
-
 **What is ZPL (Zebra programming Language)?**
 
 It is the command based programming language used by the printers as instructions to create the images printed on the labels.
