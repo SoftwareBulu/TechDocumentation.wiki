@@ -59,6 +59,8 @@ Zebra programming Language extension is .ZPL
 
 ---------------------------------------------------
 
+**Result**
+
 **References**
 
 1. https://www.zebra.com/us/en/support-downloads/knowledge-articles/ait/View-content-of-stored-ZPL-file-in-printer.html
